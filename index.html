@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Cyber Security Awareness Kit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--HERO LANDING PAGE-->
+    <div id="landingPage">
+        <div class="hero-container">
+            <h1 class="main-title">CYBER HORIZON 2.0</h1>
+            <h2 class="subtitle">Human-Centric Security Awareness Kit</h2>
+            <p class="description">
+                Transforming security standards into simple actions that change human behavior.
+                A complete, reusable, organization-ready awareness solution.
+            </p>
+            <div class="features-preview">
+                <div class="feature-card">✔️ Interactive Awareness Quiz</div>
+                <div class="feature-card">✔️ Personalized Checklists</div>
+                <div class="feature-card">✔️ Simplified Security Polices</div>
+                <div class="feature-card">✔️ Human Maturity Scoring</div>
+                <div class="feature-card">✔️ Downloadable Professional Kit</div>
+            </div>
+            <button class="start-btn" onclick="startJourney()">Start Your Security Journey</button>
+        </div>
+    </div>
+
+    <!--Profile Selection-->
+    <div id="profileScreen" class="screen" style="display: none;">
+        <div class="screen-content">
+            <h2>Select Your Profile</h2>
+            <button onclick="setProfile('Student')">Student</button>
+            <button onclick="setProfile('Employee')">Employee</button>
+            <button onclick="setProfile('Manager')">Manager</button>
+            <button onclick="setProfile('Citizen')">Citizen</button>
+        </div>
+    </div>
+
+    <!--Quiz Screen-->
+    <div id="quizScreen" class="screen" style="display: none;">
+        <div class="screen-content">
+            <p id="question"></p>
+            <button class="option-btn"></button>
+            <button class="option-btn"></button>
+            <button class="option-btn"></button>
+            <div id="progressBarContainer">
+                <div id="progressBar">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <!--Checklist Screen-->
+    <div id="checklistScreen" class="screen" style="display: none;">
+        <div class="screen-content">
+            <ul id="checklist"></ul>
+            <button onclick="showTips()">Next: Tips</button>
+        </div>
+    </div>
+
+    <!--Tips Screen-->
+    <div id="tipsScreen" class="screen" style="display: none;">
+        <div class="screen-content">
+            <ul id="tips"></ul>
+            <button onclick="showBadge()">Get Badge</button>
+        </div>
+    </div>
+
+
+    <!--Badge Screen-->
+    <div id="badgeScreen" class="screen" style="display: none;">
+        <div class="screen-content">
+            <h2>Your Security Level</h2>
+            <div id="levelBadge"></div>
+            <br>
+            <div id="badge">
+                <a href="Security-Awareness-Kit.pdf" download class="download-btn">Download Full Kit</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

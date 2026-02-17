@@ -1,0 +1,318 @@
+body{
+    font-family: 'Seoge UI', sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #270f27, #372043, #642c60);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* كل شاشة تتمركز */
+.screen {
+    background: linear-gradient(135deg, #270f27, #372043, #642c60);
+    display: none;              /* مخفية افتراضياً */
+    position: fixed;            /* تثبيت الشاشة فوق كل الصفحة */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;              /* ارتفاع كامل الشاشة */
+    justify-content: center;    /* توسيط أفقي */
+    align-items: center;        /* توسيط عمودي */
+    z-index: 10;                /* تكون فوق العناصر الثانية */
+}
+
+/* الكارد الداخلي */
+.screen-content {
+    width: 100%;
+    max-width: 600px;
+    margin: 40 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    background-color: #270f27;
+    box-sizing: border-box;
+}
+
+/* Buttons (Profiles & Options) */
+.screen button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 1rem;
+    background: #b700ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #0f111a;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.screen button:hover {
+    transform: scale(1.05);
+    background: #bb00cc;
+}
+
+/* Option Buttons */
+.option-btn {
+    background-color: #642c60;
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.option-btn:hover {
+  background-color: #372043;
+}
+
+/* ------------------- Progress Bar ------------------- */
+#progressBarContainer {
+    background: #1b1f32;
+    border-radius: 12px;
+    height: 25px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    background: goldenrod;
+    height: 100%;
+    width: 0;
+    line-height: 25px;
+    color: #0f111a;
+    font-weight: bold;
+    border-radius: 12px 0 0 12px;
+    transition: width 0.4s ease;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+li{
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.download-btn{
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: #f321e2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.download-btn:hover{
+    background-color: #bc40b2;
+}
+
+#landingPage {
+    height: 100vh;
+    background: linear-gradient(135deg, #270f27, #372043, #642c60);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.hero-container {
+    text-align: center;
+    max-width: 900px;
+    padding: 40px;
+}
+
+.main-title {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #aa00ff;
+}
+
+.description {
+    font-size: 18px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.features-preview {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.feature-card {
+    background-color: rgba(161, 147, 167, 0.1);
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    backdrop-filter: blur(5px);
+}
+
+.start-btn {
+    background-color: #e100ff;
+    color: #1f0f27;
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+.start-btn:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+#badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+/* Download Button */
+.download-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    max-width: 250px;
+    background: #ffbb00;
+    color: #0f111a;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.download-btn:hover {
+    transform: scale(1.05);
+    background: rgb(255, 174, 0);
+}
+
+/* ------------------- Responsive ------------------- */
+@media screen and (max-width: 768px) {
+    .features-preview {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+.level-badge {
+    margin: 20px auto;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    width: fit-content;
+    animation: pop 0.4s ease-in-out;
+}
+
+.badge-beginner {
+    background: linear-gradient(45deg, #4caf50, #2e7d32);
+}
+
+.badge-intermediate {
+    background: linear-gradient(45deg, #ff9800, #ef6c00);
+}
+
+.badge-advanced {
+    background: linear-gradient(45deg, #3f51b5, #1a237e);
+    box-shadow: 0 0 15px rgba(63, 81, 181, 0.6);
+}
+
+@keyframes pop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .hero-container {
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .main-title {
+        font-size: 22px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .features-preview {
+        flex-direction: column;   /* تصبح الكروت عمودية على الموبايل */
+        align-items: center;      /* وتظل بالوسط */
+    }
+
+    .feature-card {
+        width: 80%;
+        font-size: 14px;
+    }
+
+    .screen-content {
+        width: 90%;
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .option-btn{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .screen-content button,
+
+    .screen-content ul{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    button,
+    .download-btn {
+        max-width: 80%;
+        padding: 10px 15px;
+    }
+
+    #progressBarContainer {
+        width: 100%;
+    }
+
+    .level-badge {
+        font-size: 16px;
+        padding: 12px 20px;
+    }
+}
